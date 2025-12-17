@@ -1,0 +1,17 @@
+根據我們在 app_v2.py 的設定：
+app.register_blueprint(customer_churn_bank_blueprint, url_prefix='/api/customer_churn_bank')
+
+這意味著前端的 fetch 或 axios 請求網址如下：
+
+單筆預測 (Single Predict):
+
+Method: POST
+
+URL: http://localhost:5000/api/customer_churn_bank/predict
+
+Body: (維持一樣的 JSON)
+{
+  "CreditScore": 650,
+  "Age": 40,
+  ...
+}
